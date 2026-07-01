@@ -1,0 +1,68 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.introName {
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--color-accent);
+  margin: 0;
+}
+
+.tagline {
+  margin: var(--space-sm) 0 0;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--color-highlight);
+}
+
+.bio {
+  margin: var(--space-md) 0 0;
+  color: color-mix(in srgb, var(--color-foreground) 80%, transparent);
+}
+
+.categoryTitle {
+  margin: 0 0 var(--space-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+.techGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.techCategory {
+  display: flex;
+  flex-direction: column;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.pill {
+  border-radius: var(--radius-full);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.pillAccent {
+  composes: pill;
+  background: var(--color-accent-light);
+  color: var(--color-accent);
+}
+
+.pillHighlight {
+  composes: pill;
+  background: var(--color-highlight-light);
+  color: var(--color-highlight);
+}

@@ -1,0 +1,71 @@
+.card {
+  width: 100%;
+  max-width: 24rem;
+  margin: 0 auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  box-shadow: 0 4px 24px rgb(30 41 59 / 8%);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.subtitle {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.input {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.625rem 0.75rem;
+  font: inherit;
+  background: var(--color-surface);
+}
+
+.input:focus {
+  outline: 2px solid var(--color-accent-light);
+  border-color: var(--color-accent);
+}
+
+.error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 0.875rem;
+}
+
+.button {
+  margin-top: var(--space-sm);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: white;
+  padding: 0.625rem 1rem;
+  font-weight: 500;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

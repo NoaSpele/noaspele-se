@@ -1,0 +1,5 @@
+.main {
+  margin: 0 auto;
+  max-width: var(--max-width);
+  padding: var(--space-xl) var(--space-lg);
+}

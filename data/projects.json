@@ -1,0 +1,25 @@
+[
+  {
+    "id": "taskflow",
+    "name": "Taskflow",
+    "description": "A minimalist task manager with drag-and-drop boards, real-time sync, and keyboard shortcuts for power users.",
+    "tech": ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS"],
+    "url": "https://taskflow.example.com",
+    "repo": "https://github.com/noaspele/taskflow"
+  },
+  {
+    "id": "weather-cli",
+    "name": "Weather CLI",
+    "description": "A command-line tool that fetches weather forecasts from Open-Meteo with a beautiful terminal UI.",
+    "tech": ["Rust", "Clap", "Ratatui"],
+    "repo": "https://github.com/noaspele/weather-cli"
+  },
+  {
+    "id": "recipe-box",
+    "name": "Recipe Box",
+    "description": "Personal recipe collection app with ingredient scaling, meal planning, and grocery list export.",
+    "tech": ["React", "Node.js", "MongoDB"],
+    "url": "https://recipebox.example.com",
+    "repo": "https://github.com/noaspele/recipe-box"
+  }
+]

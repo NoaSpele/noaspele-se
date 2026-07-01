@@ -1,0 +1,15 @@
+.links {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.link {
+  color: var(--color-muted);
+  transition: color 0.15s ease;
+  display: flex;
+  align-items: center;
+}
+
+.link:hover {
+  color: var(--color-accent);
+}

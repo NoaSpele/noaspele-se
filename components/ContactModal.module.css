@@ -1,0 +1,107 @@
+.dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  margin: auto;
+  width: calc(100% - 2rem);
+  max-width: 28rem;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, transparent);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-foreground);
+  padding: 0;
+  box-shadow: 0 20px 25px -5px color-mix(in srgb, var(--color-accent) 10%, transparent);
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-accent) 15%, transparent);
+  background: var(--color-accent-light);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.closeButton {
+  color: var(--color-muted);
+  transition: color 0.15s ease;
+  display: flex;
+  align-items: center;
+}
+
+.closeButton:hover {
+  color: var(--color-accent);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: 1.25rem var(--space-lg);
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  font-size: 0.875rem;
+}
+
+.input,
+.textarea {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-background);
+  padding: 0.5rem 0.75rem;
+  color: var(--color-foreground);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-accent) 20%, transparent);
+}
+
+.textarea {
+  resize: none;
+}
+
+.submitButton {
+  margin-top: var(--space-xs);
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fff;
+  transition: background-color 0.15s ease;
+}
+
+.submitButton:hover {
+  background: var(--color-accent-hover);
+}
+
+.footer {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.footerText {
+  margin: 0 0 var(--space-md);
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}

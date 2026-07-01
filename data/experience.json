@@ -1,0 +1,40 @@
+[
+  {
+    "id": "acme-corp-2022",
+    "title": "Senior Software Engineer - Test",
+    "company": "Acme Corp",
+    "period": "2022 — Present",
+    "summary": "Leading frontend development for a customer-facing platform, mentoring junior engineers, and driving technical decisions across the web stack.",
+    "details": [
+      "Architected and shipped a new dashboard used by 10k+ daily active users",
+      "Reduced page load times by 40% through code splitting and performance audits",
+      "Established frontend testing standards and CI pipelines for the team",
+      "Mentored two junior developers through structured code reviews and pairing"
+    ]
+  },
+  {
+    "id": "startup-labs-2019",
+    "title": "Software Engineer",
+    "company": "Startup Labs",
+    "period": "2019 — 2022",
+    "summary": "Full-stack developer building features for a B2B SaaS product from early stage through Series A.",
+    "details": [
+      "Built core billing and subscription flows using Stripe integration",
+      "Designed RESTful APIs consumed by web and mobile clients",
+      "Collaborated with product and design to iterate on user onboarding",
+      "Introduced TypeScript across the codebase, improving type safety and DX"
+    ]
+  },
+  {
+    "id": "digital-agency-2017",
+    "title": "Junior Developer",
+    "company": "Digital Agency",
+    "period": "2017 — 2019",
+    "summary": "Developed client websites and internal tools using modern JavaScript frameworks.",
+    "details": [
+      "Delivered 15+ client projects on time and within budget",
+      "Implemented responsive designs with accessibility best practices",
+      "Maintained legacy PHP applications while migrating features to React"
+    ]
+  }
+]
